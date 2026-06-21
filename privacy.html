@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Client Feedback Collector Privacy Policy</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #f7f4ee;
+        --panel: #fffdfa;
+        --text: #1f2937;
+        --muted: #5b6472;
+        --border: #e5ded2;
+        --accent: #1d4ed8;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Georgia, "Times New Roman", serif;
+        background: linear-gradient(180deg, #f4efe6 0%, var(--bg) 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      main {
+        width: min(860px, calc(100vw - 32px));
+        margin: 40px auto;
+        padding: 32px;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        box-shadow: 0 18px 50px rgba(40, 32, 20, 0.08);
+      }
+
+      h1,
+      h2 {
+        line-height: 1.2;
+        margin: 0 0 16px;
+      }
+
+      h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+      }
+
+      h2 {
+        margin-top: 32px;
+        font-size: 1.35rem;
+      }
+
+      p,
+      li {
+        font-size: 1.05rem;
+      }
+
+      .lead {
+        font-size: 1.1rem;
+        color: var(--muted);
+      }
+
+      .meta {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      a {
+        color: var(--accent);
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      code {
+        font-family:
+          ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+          "Liberation Mono", "Courier New", monospace;
+        font-size: 0.95em;
+      }
+
+      @media (max-width: 640px) {
+        main {
+          margin: 16px auto;
+          padding: 22px 18px;
+          border-radius: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Privacy Policy for Client Feedback Collector</h1>
+      <p class="meta">Last updated: June 21, 2026</p>
+
+      <p class="lead">
+        Client Feedback Collector is a Chrome extension that lets users annotate
+        webpages, save feedback locally, and export feedback as DOCX reports.
+      </p>
+
+      <h2>What this extension does</h2>
+      <p>
+        The extension is used to collect visual feedback on webpages. Users can
+        select page elements, add comments and annotations, capture screenshots,
+        organize feedback into projects, and download a DOCX report.
+      </p>
+
+      <h2>What data is handled</h2>
+      <p>
+        The extension may handle the following data when the user creates
+        feedback:
+      </p>
+      <ul>
+        <li>Current webpage URL and page title</li>
+        <li>Optional page referrer</li>
+        <li>Screenshot images created by the user during feedback capture</li>
+        <li>
+          Selected element details such as tag name, CSS selector, bounds, and
+          text snippet
+        </li>
+        <li>User-entered feedback comments</li>
+        <li>Project name and optional client name entered by the user</li>
+        <li>
+          Browser context needed for report generation, such as viewport size
+          and language
+        </li>
+      </ul>
+
+      <h2>How data is used</h2>
+      <p>
+        This data is used only to provide the extension's core functionality:
+      </p>
+      <ul>
+        <li>Running the on-page feedback and annotation interface</li>
+        <li>
+          Saving feedback items and project history locally in the browser
+        </li>
+        <li>Generating DOCX feedback reports for the user</li>
+        <li>Letting the user preview and manage saved feedback records</li>
+      </ul>
+
+      <h2>Where data is stored</h2>
+      <p>
+        Feedback data is stored locally in the user's browser using Chrome
+        extension storage. The extension uses <code>storage</code> and
+        <code>unlimitedStorage</code> so screenshots and project history can be
+        saved without relying on a separate backend service.
+      </p>
+
+      <h2>Data sharing</h2>
+      <p>
+        The extension does not sell user data. The extension does not transfer
+        collected feedback data to the developer's servers or to third parties.
+        Data remains local unless the user explicitly exports a DOCX file or
+        otherwise shares generated output themselves.
+      </p>
+
+      <h2>Remote code</h2>
+      <p>
+        The extension does not use remote code. Its functionality is packaged in
+        the extension bundle and is not fetched from remote servers for
+        execution.
+      </p>
+
+      <h2>Permissions</h2>
+      <ul>
+        <li>
+          <code>activeTab</code>: used to work with the tab the user is
+          currently reviewing
+        </li>
+        <li>
+          <code>scripting</code>: used to run the feedback overlay on the
+          current page
+        </li>
+        <li>
+          <code>tabs</code>: used to identify the active tab and open screenshot
+          previews
+        </li>
+        <li>
+          <code>downloads</code>: used to save the generated DOCX report to the
+          user's device
+        </li>
+        <li>
+          <code>storage</code> and <code>unlimitedStorage</code>: used to save
+          feedback locally
+        </li>
+        <li>
+          Host permissions: used to enable annotation and screenshot-based
+          feedback on webpages the user chooses to review
+        </li>
+      </ul>
+
+      <h2>User control and deletion</h2>
+      <p>
+        Users can delete saved feedback and projects from the extension
+        interface. Removing the extension also removes future access to its
+        local storage. Users can additionally clear the extension's stored data
+        through Chrome's extension management tools.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        my email address is
+        <a href="mailto:ihorkharchyshyn@gmail.com">
+          ihorkharchyshyn@gmail.com
+        </a>
+      </p>
+    </main>
+  </body>
+</html>
